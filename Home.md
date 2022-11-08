@@ -66,4 +66,4 @@ Review Object |
 |  | 리뷰삭제 | DELETE | /musics/reviews/<int:review_id>/ |  |  |
 
 ## 5. 🍺 이렇게 문제 해결했어요.
-<a href="">상세보기 이동!</a>
+<a href="https://github.com/sparta-USD/Na-dle/wiki/%ED%8A%B8%EB%9F%AC%EB%B8%94%EC%8A%88%ED%8C%85#-%ED%8A%B8%EB%9F%AC%EB%B8%94%EC%8A%88%ED%8C%85">상세보기 이동!</a>
